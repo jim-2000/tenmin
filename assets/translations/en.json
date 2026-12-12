@@ -1,0 +1,59 @@
+{
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "unreadBadge": "{} unread",
+    "new": "New",
+    "unread": "Unread",
+    "read": "Read",
+    "attachment": "Attachment"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{} min ago",
+    "hoursAgo": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "subtitle": "New notices from your school show up here",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpSubtitle": "There are no unread notices right now",
+    "categoryTitle": "Nothing here",
+    "categorySubtitle": "No notices in this category yet"
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "subtitle": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "snackbar": {
+    "markReadFailed": "Couldn't mark as read",
+    "markAllFailed": "Couldn't mark all as read",
+    "refreshFailed": "Couldn't refresh notices",
+    "retry": "RETRY"
+  },
+  "settings": {
+    "title": "Settings",
+    "preferences": "Preferences",
+    "appearance": "Appearance",
+    "language": "Language",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark"
+  },
+  "dev": {
+    "title": "Developer tools",
+    "subtitle": "Each switch affects only the next call",
+    "failNextLoad": "Fail next load",
+    "failNextSave": "Fail next save",
+    "emptyNextLoad": "Empty next load"
+  }
+}

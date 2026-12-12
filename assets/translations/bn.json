@@ -1,0 +1,59 @@
+{
+  "notices": {
+    "title": "নোটিশ",
+    "markAllRead": "সব পড়া হয়েছে",
+    "unreadBadge": "{}টি অপঠিত",
+    "new": "নতুন",
+    "unread": "অপঠিত",
+    "read": "পঠিত",
+    "attachment": "সংযুক্তি"
+  },
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "time": {
+    "justNow": "এইমাত্র",
+    "minutesAgo": "{} মিনিট আগে",
+    "hoursAgo": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "empty": {
+    "title": "এখনো কোনো নোটিশ নেই",
+    "subtitle": "আপনার প্রতিষ্ঠানের নতুন নোটিশ এখানে দেখা যাবে",
+    "caughtUpTitle": "সব নোটিশ পড়া শেষ",
+    "caughtUpSubtitle": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই",
+    "categoryTitle": "এখানে কিছু নেই",
+    "categorySubtitle": "এই বিভাগে এখনো কোনো নোটিশ নেই"
+  },
+  "error": {
+    "title": "নোটিশ লোড করা যায়নি",
+    "subtitle": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা"
+  },
+  "snackbar": {
+    "markReadFailed": "পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "markAllFailed": "সব পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "refreshFailed": "নোটিশ রিফ্রেশ করা যায়নি",
+    "retry": "আবার"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "preferences": "পছন্দসমূহ",
+    "appearance": "প্রদর্শন",
+    "language": "ভাষা",
+    "themeSystem": "সিস্টেম",
+    "themeLight": "লাইট",
+    "themeDark": "ডার্ক"
+  },
+  "dev": {
+    "title": "ডেভেলপার টুলস",
+    "subtitle": "প্রতিটি সুইচ শুধু পরের কলে কাজ করবে",
+    "failNextLoad": "পরের লোড ব্যর্থ হবে",
+    "failNextSave": "পরের সেভ ব্যর্থ হবে",
+    "emptyNextLoad": "পরের লোড খালি আসবে"
+  }
+}
