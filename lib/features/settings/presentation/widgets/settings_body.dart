@@ -17,19 +17,20 @@ class SettingsBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dimension = context.dimension;
-    return ListView(
-      padding: EdgeInsets.all(dimension.lg),
+    return Column(
       children: [
-        SettingsGroup(
-          title: AppString.settingsPreferences.tr(),
-          children: const [AppearanceTile(), LanguageTile()],
+        Expanded(
+          child: ListView(
+            padding: EdgeInsets.all(dimension.lg),
+            children: [
+              SettingsGroup(title: AppString.settingsPreferences.tr(), children: const [AppearanceTile(), LanguageTile()]),
+              if (Env.isDev) ...[SizedBox(height: dimension.xl), const DevSwitchGroup()],
+              SizedBox(height: dimension.xxl),
+            ],
+          ),
         ),
-        if (Env.isDev) ...[
-          SizedBox(height: dimension.xl),
-          const DevSwitchGroup(),
-        ],
-        SizedBox(height: dimension.xxl),
         const AppInfoFooter(),
+        SizedBox(height: dimension.xxl),
       ],
     );
   }

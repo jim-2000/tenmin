@@ -20,11 +20,8 @@ Future<void> main() async {
       supportedLocales: AppLocales.supported,
       path: AppLocales.path,
       fallbackLocale: AppLocales.en,
-      child: ProviderScope(
-        retry: (_, _) => null,
-        overrides: noticeOverrides(readFlags),
-        child: const App(),
-      ),
+
+      child: ProviderScope(retry: (_, _) => null, overrides: noticeOverrides(readFlags), child: const App()),
     ),
   );
 }

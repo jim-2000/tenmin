@@ -13,16 +13,6 @@ class App extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    return MaterialApp.router(
-      title: Env.appName,
-      debugShowCheckedModeBanner: Env.isDev,
-      routerConfig: ref.watch(appRouterProvider),
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
-      themeMode: ref.watch(themeModeControllerProvider),
-      locale: context.locale,
-      supportedLocales: context.supportedLocales,
-      localizationsDelegates: context.localizationDelegates,
-    );
+    return MaterialApp.router(title: Env.appName, debugShowCheckedModeBanner: false, routerConfig: ref.watch(appRouterProvider), theme: AppTheme.light, darkTheme: AppTheme.dark, themeMode: ref.watch(themeModeControllerProvider), locale: context.locale, supportedLocales: context.supportedLocales, localizationsDelegates: context.localizationDelegates);
   }
 }
